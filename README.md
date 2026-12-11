@@ -1,1 +1,1 @@
-# Portfolio
+# Portfólio — Kayque Almeida\n\nSite pessoal em HTML, CSS e JavaScript. Abra `index.html` ou publique a pasta raiz pelo GitHub Pages.\n

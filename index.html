@@ -1,284 +1,142 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de Kayque Almeida, técnico em Desenvolvimento de Sistemas.">
+    <meta name="theme-color" content="#10111a">
+    <title>Kayque Almeida | Desenvolvedor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Slab:wght@400;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="./css/reset.css">
     <link rel="stylesheet" href="./css/style.css">
     <script src="./js/main.js" defer></script>
-
-    <title>Portfólio | Kayque Almeida</title>
 </head>
 
-<body class="dark-theme">
-
-    <!-- ========================================================= -->
-    <!-- HEADER -->
-    <!-- ========================================================= -->
-    <header id="header">
-        <a href="#" class="logo"><strong>Kayque <span>Almeida</span></strong> | Desenvolvedor</a>
-
-        <!-- Toggle de Tema -->
-        <button class="theme-toggle" id="themeToggle">
-            <span class="theme-toggle__icon theme-toggle__icon--sun">
-                <i class='bx bx-sun'></i>
-            </span>
-            <span class="theme-toggle__icon theme-toggle__icon--moon">
-                <i class='bx bx-moon'></i>
-            </span>
-        </button>
+<body>
+    <header class="header" id="inicio">
+        <nav><a href="#sobre">Sobre</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a
+                href="#formacao">Formação</a><a href="#contato">Contato</a></nav>
+        <button id="themeToggle" aria-label="Alternar tema"><i class="bx bx-sun"></i></button>
     </header>
-
-
-    <!-- ========================================================= -->
-    <!-- MAIN -->
-    <!-- ========================================================= -->
-    <main id="main">
-
-        <!-- ================= HERO ================= -->
-        <section class="hero">
-            <div class="sobre-mim">
-
-                <div class="sobre">
-                    <h1>Olá, eu sou o <span>Kayque</span></h1>
-                    <p class="inf-sobre">
-                        Curso o ensino médio técnico em Recursos Humanos pela ETEC de Jandira, além de estudar Desenvolvimento de Sistemas pelo SENAI de Jandira.
-
-Sou uma pessoa com forte afinidade com a área de exatas, com grande interesse em matemática, física e computação. Busco oportunidades de aprendizado e desenvolvimento, com o objetivo de evoluir tanto pessoal quanto profissionalmente.
-                    </p>
-
-                    <div class="hero__botoes">
-                        <a class="btn-social" href="https://github.com/KayqueBrenno1" target="_blank" rel="noopener noreferrer">
-                            <i class='bx bxl-github'></i> GitHub
-                        </a>
-                        <a class="btn-social" href="https://www.linkedin.com/in/kayque-brenno?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">
-                            <i class='bx bxl-linkedin'></i> LinkedIn
-                        </a>
-                    </div>
+    <main>
+        <section class="hero wrap" id="sobre">
+            <div class="intro">
+                <p class="muted">Olá, meu nome é</p>
+                <h1>Kayque <span>Almeida</span></h1>
+                <p class="lead">Concluí o curso técnico em Desenvolvimento de Sistemas pelo SENAI de Jandira e o ensino
+                    médio técnico em Recursos Humanos pela ETEC de Jandira. Tenho interesse em desenvolvimento de
+                    software, backend, bancos de dados e em transformar problemas reais em soluções digitais.</p>
+                <div class="actions"><a class="btn primary" href="#projetos">Ver projetos <i
+                            class="bx bx-right-arrow-alt"></i></a><a class="btn" href="#contato">Entrar em contato</a>
                 </div>
-
-                <div class="foto">
-                    <img src="./img/foto-kayque.jpg" alt="Foto de Kayque Almeida">
+                <div class="socials"><a href="https://github.com/KayqueBrenno1" target="_blank" rel="noopener"><i
+                            class="bx bxl-github"></i> GitHub <i class="bx bx-up-right-arrow-alt"></i></a>
+                    <a href="https://www.linkedin.com/in/kayque-brenno?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                        target="_blank" rel="noopener"><i class="bx bxl-linkedin"></i> LinkedIn <i
+                            class="bx bx-up-right-arrow-alt"></i></a>
                 </div>
-
+            </div>
+            <div class="portrait"><img src="./img/foto-kayque.jpg" alt="Foto de Kayque Almeida">
+                <p>Desenvolvedor em constante aprendizado</p>
             </div>
         </section>
-
-
-        <!-- ========================================================= -->
-        <!-- SECTION HABILIDADES -->
-        <!-- ========================================================= -->
-        <section class="section" id="skills">
-
-            <div class="section__header">
-                <span class="section__label">Tecnologias</span>
-                <p class="section__subtitle">
-                    Ferramentas e linguagens que utilizo atualmente.
-                </p>
-            </div>
-
-            <div class="skills-grid">
-
-                <article class="skill-card" style="--pct:100%">
-                    <div class="skill-card__icon"><i class='bx bxl-html5'></i></div>
-                    <h3 class="skill-card__name">HTML5</h3>
-                   
-                    <div class="skill-card__bar">
-                        <div class="skill-card__bar-fill"></div>
-                    </div>
+        <section class="section wrap" id="habilidades">
+            <p class="kicker">O que utilizo</p>
+            <h2>Habilidades <span>técnicas</span></h2>
+            <p class="muted">Conhecimentos desenvolvidos durante minha formação e em projetos práticos.</p>
+            <div class="grid skills">
+                <article><i class="bx bx-code-alt"></i>
+                    <h3>Desenvolvimento</h3>
+                    <p>JavaScript, Node.js, HTML5 e CSS3.</p>
                 </article>
-
-                <article class="skill-card" style="--pct:100%">
-                    <div class="skill-card__icon"><i class='bx bxl-css3'></i></div>
-                    <h3 class="skill-card__name">CSS3</h3>
-                    
-                    <div class="skill-card__bar">
-                        <div class="skill-card__bar-fill"></div>
-                    </div>
+                <article><i class="bx bx-data"></i>
+                    <h3>Banco de dados</h3>
+                    <p>Modelagem, consultas SQL e MySQL.</p>
                 </article>
-
-                <article class="skill-card" style="--pct:100%">
-                    <div class="skill-card__icon"><i class='bx bxl-javascript'></i></div>
-                    <h3 class="skill-card__name">JavaScript</h3>
-                    
-                    <div class="skill-card__bar">
-                        <div class="skill-card__bar-fill"></div>
-                    </div>
+                <article><i class="bx bx-plug"></i>
+                    <h3>Backend e integração</h3>
+                    <p>APIs REST, Express.js e integração entre aplicações.</p>
                 </article>
-
-                <article class="skill-card" style="--pct:100%">
-                    <div class="skill-card__icon"><i class='bx bxl-nodejs'></i></div>
-                    <h3 class="skill-card__name">Node.js</h3>
-                    
-                    <div class="skill-card__bar">
-                        <div class="skill-card__bar-fill"></div>
-                    </div>
+                <article><i class="bx bxl-git"></i>
+                    <h3>Versionamento</h3>
+                    <p>Git e GitHub.</p>
                 </article>
-
-                <article class="skill-card" style="--pct:100%">
-                    <div class="skill-card__icon"><i class='bx bx-data'></i></div>
-                    <h3 class="skill-card__name">MySQL / API REST</h3>
-                   
-                    <div class="skill-card__bar">
-                        <div class="skill-card__bar-fill"></div>
-                    </div>
+                <article><i class="bx bx-mobile-alt"></i>
+                    <h3>Desenvolvimento mobile</h3>
+                    <p>Android, Kotlin e Jetpack Compose.</p>
                 </article>
-
-                <article class="skill-card" style="--pct:100%">
-                    <div class="skill-card__icon"><i class='bx bxl-github'></i></div>
-                    <h3 class="skill-card__name">Git / GitHub</h3>
-                    
-                    <div class="skill-card__bar">
-                        <div class="skill-card__bar-fill"></div>
-                    </div>
-                </article>
-
             </div>
         </section>
-
-
-        <!-- ========================================================= -->
-        <!-- SECTION PROJETOS -->
-        <!-- ========================================================= -->
-        <section class="section" id="projects">
-
-            <div class="section__header">
-                <span class="section__label">Portfólio</span>
-                <h2 class="section__title">Projetos em <span class="highlight">Destaque</span></h2>
-            </div>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-                    <div class="project-card__top">
-                        <span class="project-card__type">Website</span>
-                        <div class="project-card__links">
-                            <a href="https://github.com/PyetroSouza/rifa_pascoa" class="project-card__link"><i class='bx bxl-github'></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-card__title">Rifa de Páscoa Online</h3>
-                    <p class="project-card__desc">Projeto realizado em equipe para facilitar na venda de números de uma rifa.</p>
-                    <div class="project-card__tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JS</span>
-                    </div>
+        <section class="section wrap" id="projetos">
+            <p class="kicker">Trabalhos selecionados</p>
+            <h2>Projetos em <span>destaque</span></h2>
+            <div class="grid projects">
+                <article class="project featured"><small>Projeto de conclusão de curso · Backend</small>
+                    <h3>Back-End MedTime</h3>
+                    <p>API backend do sistema de controle de medicamentos voltado ao apoio de idosos e seus cuidadores,
+                        com gerenciamento de medicamentos, prescrições, horários, histórico e estoque.</p>
+                    <div class="tags"><span>Node.js</span><span>Express</span><span>APIs
+                            REST</span><span>Knex</span></div>
+                    <a href="https://github.com/FranciscoWala/TCC-HealthSystem-BackEnd" target="_blank"
+                        rel="noopener">Ver no GitHub <i class="bx bx-up-right-arrow-alt"></i></a>
                 </article>
-
-                <article class="project-card">
-                    <div class="project-card__top">
-                        <span class="project-card__type">API</span>
-                        <div class="project-card__links">
-                            <a href="https://github.com/KayqueBrenno1/api-whatsapp" class="project-card__link"><i class='bx bxl-github'></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-card__title">API Whatsapp</h3>
-                    <p class="project-card__desc">Esta API simula o funcionamento básico do WhatsApp, utilizando Node.js, hospedagem no Render e com documentação no Postman.
+                <article class="project"><small>Projeto de conclusão de curso · Mobile</small>
+                    <h3>Mobile MedTime</h3>
+                    <p>Aplicativo Android do MedTime, desenvolvido para facilitar o acompanhamento de medicamentos e
+                        tratamentos por pacientes e cuidadores.</p>
+                    <div class="tags"><span>Android</span><span>Kotlin</span><span>Jetpack Compose</span></div>
+                    <a href="https://github.com/KayqueBrenno1/V2-Mobile-MedTime" target="_blank"
+                        rel="noopener">Ver no GitHub <i class="bx bx-up-right-arrow-alt"></i></a>
+                </article>
+                <article class="project"><small>Backend</small>
+                    <h3>Back-End Delícias Geladas</h3>
+                    <p>Projeto backend para apoiar o gerenciamento e o controle de produtos de uma operação de bebidas.
                     </p>
-                    <div class="project-card__tags">
-                        <span class="tag">NodeJS</span>
-                        <span class="tag">Render</span>
-                        <span class="tag">Postman</span>
-                    </div>
+                    <div class="tags"><span>Node.js</span><span>Express</span><span>APIs
+                            REST</span><span>Knex</span></div>
+                    <a href="https://github.com/KayqueBrenno1/e-core_back-end_area-adm" target="_blank"
+                        rel="noopener">Ver no GitHub <i class="bx bx-up-right-arrow-alt"></i></a>
                 </article>
-
-                <article class="project-card">
-                    <div class="project-card__top">
-                        <span class="project-card__type">API</span>
-                        <div class="project-card__links">
-                            <a href="https://github.com/KayqueBrenno1/e-core_back-end_area-adm" class="project-card__link"><i class='bx bxl-github'></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-card__title">API Controle de Bebidas</h3>
-                    <p class="project-card__desc">Esta API faz o controle de bebidas.
-                    </p>
-                    <div class="project-card__tags">
-                        <span class="tag">NodeJS</span>
-                    </div>
+                <article class="project"><small>Website</small>
+                    <h3>Rifa de Páscoa Online</h3>
+                    <p>Projeto desenvolvido em equipe para facilitar a divulgação e a venda de números de uma rifa.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a href="https://github.com/PyetroSouza/rifa_pascoa" target="_blank" rel="noopener">Ver no GitHub <i
+                            class="bx bx-up-right-arrow-alt"></i></a>
                 </article>
             </div>
         </section>
-
-
-        <!-- ========================================================= -->
-        <!-- SECTION EXPERIÊNCIAS -->
-        <!-- ========================================================= -->
-        <section class="section" id="experience">
-
-            <div class="section__header">
-                <span class="section__label">Trajetória</span>
-                <h2 class="section__title">Formação</h2>
-            </div>
-
-            <div class="experience-layout">
-
-                <div class="exp-group">
-                    <h3 class="exp-group__title"><i class='bx bx-book'></i> Formação / Cursos</h3>
-
-                    <div class="courses-list">
-                        <div class="course-card">
-                            <div class="course-card__header">
-                                <span class="course-card__badge course-card__badge--progress">Em andamento</span>
-                                <span class="course-card__year">2025 - 2026</span>
-                            </div>
-                            <h4 class="course-card__name">Técnico em Desenvolvimento de Sistemas</h4>
-                            <p class="course-card__platform">SENAI de Jandira - Professor Vicente Amato</p>
-                        </div>
-
-                        <div class="course-card">
-                            <div class="course-card__header">
-                                <span class="course-card__badge course-card__badge--progress">Em andamento</span>
-                                <span class="course-card__year">2024 - 2026</span>
-                            </div>
-                            <h4 class="course-card__name">Ensino Médio Técnico com Habilitação em Recusos Humanos</h4>
-                            <p class="course-card__platform">ETEC Prefeito Braz Paschoalin</p>
-                        </div>
-                    </div>
-                </div>
-
+        <section class="section wrap" id="formacao">
+            <p class="kicker">Minha trajetória</p>
+            <h2>Formação <span>acadêmica</span></h2>
+            <div class="grid education">
+                <article><small>2025 – 2026</small>
+                    <h3>Técnico em Desenvolvimento de Sistemas</h3>
+                    <p>SENAI de Jandira – Professor Vicente Amato</p><b>Concluído</b>
+                </article>
+                <article><small>2024 – 2026</small>
+                    <h3>Ensino Médio Técnico em Recursos Humanos</h3>
+                    <p>ETEC Prefeito Braz Paschoalin – Jandira</p><b>Concluído</b>
+                </article>
             </div>
         </section>
-
     </main>
-
-
-    <!-- ========================================================= -->
-    <!-- FOOTER -->
-    <!-- ========================================================= -->
-    <footer class="footer" id="footer">
-        <div class="footer__inner">
-
-            <div class="footer__top">
-                <h2 class="footer__title">Entre em contato</h2>
-
-                <div class="footer__contact-links">
-                    <a href="mailto:kayquebrennoferreira@gmail.com" class="footer__contact-item"><i class='bx bx-envelope'></i> kayquebrennoferreira@gmail.com</a>
-                    <a href="https://wa.me/5511965290428?text=Olá,%20vi%20seu%20perfil%20e%20gostaria%20de%20conversar." class="footer__contact-item"><i class='bx bx-phone'></i> (11) 96529-0428</a>
-                </div>
-            </div>
-
-            <div class="footer__divider"></div>
-
-            <div class="footer__bottom">
-                <p class="footer__thanks">
-                    Obrigado por visitar meu portfólio. Estou sempre aberto a novas oportunidades e conexões
-                    profissionais.
-                </p>
-
-                <div class="footer__social">
-                    <a href="https://github.com/KayqueBrenno1/" class="footer__social-link"><i class='bx bxl-github'></i></a>
-                    <a href="https://www.linkedin.com/in/kayque-brenno/" class="footer__social-link"><i class='bx bxl-linkedin'></i></a>
-                </div>
-
-                <p class="footer__copy">© 2026 Kayque Almeida. Todos os direitos reservados.</p>
-            </div>
-
+    <footer class="wrap" id="contato">
+        <p class="kicker">Vamos conversar?</p>
+        <h2>Estou aberto a <span>novas oportunidades.</span></h2>
+        <p class="muted">Tenho interesse em oportunidades de estágio e posições iniciais na área de desenvolvimento de
+            software.</p>
+        <div class="contacts"><a href="mailto:kayquebrennoferreira@gmail.com"><i class="bx bx-envelope"></i>
+                kayquebrennoferreira@gmail.com</a>
+            <a href="https://wa.me/5511965290428?text=Ol%C3%A1%20Kayque%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20entrar%20em%20contato"
+                target="_blank" rel="noopener"><i class="bx bx-phone"></i> (11) 96529-0428</a>
         </div>
+        <div class="foot"><span>© 2026 Kayque Almeida</span><a href="#inicio">Voltar ao topo ↑</a></div>
     </footer>
 </body>
 
